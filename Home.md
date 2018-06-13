@@ -1,1 +1,1 @@
-Welcome to the ntc_configs wiki!
+Welcome to the Yahoo ntc_configs wiki!
