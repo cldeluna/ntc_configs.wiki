@@ -1,8 +1,8 @@
-##Post Class1 Notes
+## Post Class1 Notes
 
 
 
-###Evolution of a script and refactoring.
+### Evolution of a script and refactoring.
 
 We touched on refactoring during class last week.
 
