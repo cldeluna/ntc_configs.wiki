@@ -1,4 +1,4 @@
-Welcome to the Yahoo ntc_configs wiki!
+
 
 
 Evolution of a script and refactoring.
