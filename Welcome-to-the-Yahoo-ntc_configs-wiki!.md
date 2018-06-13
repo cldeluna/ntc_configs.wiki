@@ -1,6 +1,11 @@
 ## Post Class1 Notes
 
 
+### Working with. Files: Slide 145. => Lab 10
+
+
+
+
 
 ### Evolution of a script and refactoring.
 
